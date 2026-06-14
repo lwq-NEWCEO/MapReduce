@@ -1,0 +1,8 @@
+brown	6
+dog	6
+fox	6
+jumps	6
+lazy	6
+over	6
+quick	6
+the	12

@@ -1,0 +1,8 @@
+brown	100000
+dog	100000
+fox	100000
+jumps	100000
+lazy	100000
+over	100000
+quick	100000
+the	200000

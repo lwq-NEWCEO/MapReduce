@@ -1,0 +1,4 @@
+fox	6
+jumps	6
+lazy	6
+quick	6

@@ -1,0 +1,4 @@
+brown	6
+dog	6
+over	6
+the	12
